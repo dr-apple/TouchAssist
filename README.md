@@ -73,7 +73,7 @@ See the [commit history](../../commits/main) for the exact diffs and reasoning.
 
 ### Case and wiring (optional)
 
-- **Wiring diagram:** [`hardware/wiring/verdrahtung-supermini.svg`](hardware/wiring/verdrahtung-supermini.svg). Pin mapping after the tinyTouch docs (sensor pin 1 VTouch → 3V3, 2 TouchOut → GPIO2, 3 VCC → 3V3, 4 TX → RX, 5 RX → TX, 6 GND → GND).
+- **Wiring diagram:** [`hardware/wiring/verdrahtung-supermini.svg`](hardware/wiring/verdrahtung-supermini.svg). Matches the firmware: sensor pin 3 (VCC) → 3V3, pin 4 (TX) → GPIO44 (RX), pin 5 (RX) → GPIO43 (TX), pin 6 (GND) → GND. Pins 1 (VTouch) and 2 (TouchOut) stay unconnected, because the firmware does not use the touch pin.
 - **3D-printable case** for the ESP32-S3 Super Mini and the touch sensor: [`hardware/case/`](hardware/case/) with `supermini-v2-top.step` and `supermini-v2-bottom.step`. Design by [tinyTouch](https://github.com/ZimengXiong/tinyTouch), MIT license, see [`hardware/case/LICENSE-tinyTouch.txt`](hardware/case/LICENSE-tinyTouch.txt).
 
 ## Setup

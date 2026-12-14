@@ -15,7 +15,7 @@
   <g font-size="20" font-weight="700">
     <text x="578" y="210" fill="#5FD6FF">TX  · GPIO43</text>
     <text x="578" y="250" fill="#B03BFF">RX  · GPIO44</text>
-    <text x="578" y="290" fill="#FFD33D">GPIO2 (Touch)</text>
+    <text x="578" y="290" fill="#777">nicht belegt</text>
   </g>
   <text x="790" y="338" fill="#f4f4f4" font-size="18" font-weight="700" text-anchor="end">GND</text>
   <text x="790" y="388" fill="#E5484D" font-size="18" font-weight="700" text-anchor="end">3V3</text>
@@ -23,13 +23,15 @@
   <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M230 258 V440 H470 V150 H560" stroke="#5FD6FF"/>
     <path d="M215 258 V460 H500 V200 H560" stroke="#B03BFF"/>
-    <path d="M200 258 V480 H530 V250 H560" stroke="#FFD33D"/>
-    <path d="M170 258 V560 H900 V388 H820" stroke="#E5484D"/>
     <path d="M185 258 V545 H890 V388 H820" stroke="#E5484D"/>
     <path d="M245 258 V590 H930 V338 H820" stroke="#f4f4f4"/>
   </g>
+  <g font-size="15" fill="#777" text-anchor="middle">
+    <text x="170" y="236" transform="rotate(-90 170 236)" text-anchor="middle"></text>
+  </g>
+  <text x="120" y="385" fill="#777" font-size="16" text-anchor="end">Pin 1 + 2 frei</text>
   <!-- Legende -->
   <g font-size="18" fill="#f4f4f4">
-    <text x="40" y="620">1 VTouch → 3V3 · 2 TouchOut → GPIO2 · 3 VCC → 3V3 · 4 TX → RX (GPIO44) · 5 RX → TX (GPIO43) · 6 GND → GND</text>
+    <text x="40" y="620">3 VCC → 3V3 · 4 TX → RX (GPIO44) · 5 RX → TX (GPIO43) · 6 GND → GND · 1 VTouch und 2 TouchOut bleiben frei (Firmware nutzt keinen Touch-Pin)</text>
   </g>
 </svg>

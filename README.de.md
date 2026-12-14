@@ -39,6 +39,7 @@ Die genauen Änderungen und Gründe stehen in der [Commit-Historie](../../commit
 
 - **Verdrahtungsplan:** [`hardware/wiring/verdrahtung-supermini.svg`](hardware/wiring/verdrahtung-supermini.svg). Passt zur Firmware: Sensor-Pin 3 (VCC) → 3V3, Pin 4 (TX) → GPIO44 (RX), Pin 5 (RX) → GPIO43 (TX), Pin 6 (GND) → GND. Pin 1 (VTouch) und Pin 2 (TouchOut) bleiben frei, weil die Firmware den Touch-Pin nicht nutzt.
 - **3D-druckbares Gehäuse** für ESP32-S3 Super Mini und Touch-Sensor: [`hardware/case/`](hardware/case/) mit `supermini-v2-top.step` und `supermini-v2-bottom.step`. Design von [tinyTouch](https://github.com/ZimengXiong/tinyTouch), MIT-Lizenz, siehe [`hardware/case/LICENSE-tinyTouch.txt`](hardware/case/LICENSE-tinyTouch.txt).
+- **Video (deutsche Sprecherstimme, Untertitel als separate SRT-Datei):** https://youtu.be/ts47tfgFFv4 · Short: https://youtube.com/shorts/X8aCPjxHI4Y
 
 ## Einrichtung
 

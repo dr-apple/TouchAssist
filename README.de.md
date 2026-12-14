@@ -35,6 +35,11 @@ Die genauen Änderungen und Gründe stehen in der [Commit-Historie](../../commit
 - **`sensing_pin` (TouchOut) wird bewusst *nicht* genutzt** – beim Testgerät meldete er dauerhaft „Finger liegt auf“, auch Sekunden nachdem kein Finger mehr in der Nähe war. Auch der Treiber von tinytouch nennt diesen Pin „nicht zuverlässig genug“. Ohne ihn fragt ESPHome im `update_interval` (Standard 500 ms) per echtem UART-Befehl ab – zuverlässig, aber mit ständigem UART-Verkehr.
 - **Bekannte Hardware-Grenze:** Die Befehle `aura_led_control`/`led_control` für den LED-Ring bestätigt der Sensor mit `OK` (im DEBUG-Log nachweisbar), die LED bleibt aber bei diesem Gerät immer auf „blau atmend“ – egal welcher Zustand/welche Farbe gesendet wird. Das sieht nach einer Firmware-/Hardware-Grenze dieses günstigen Klons aus, nicht nach etwas, das sich vom ESP32 aus beheben lässt.
 
+### Gehäuse und Verdrahtung (optional)
+
+- **Verdrahtungsplan:** [`hardware/wiring/verdrahtung-supermini.svg`](hardware/wiring/verdrahtung-supermini.svg). Pinbelegung nach der tinyTouch-Doku (Sensor-Pin 1 VTouch → 3V3, 2 TouchOut → GPIO2, 3 VCC → 3V3, 4 TX → RX, 5 RX → TX, 6 GND → GND).
+- **3D-druckbares Gehäuse** für ESP32-S3 Super Mini und Touch-Sensor: [`hardware/case/`](hardware/case/) mit `supermini-v2-top.step` und `supermini-v2-bottom.step`. Design von [tinyTouch](https://github.com/ZimengXiong/tinyTouch), MIT-Lizenz, siehe [`hardware/case/LICENSE-tinyTouch.txt`](hardware/case/LICENSE-tinyTouch.txt).
+
 ## Einrichtung
 
 ### 1. Secrets

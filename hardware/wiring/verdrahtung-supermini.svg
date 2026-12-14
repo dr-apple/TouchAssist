@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="520" fill="#0d0b0a"/>
+  <text x="450" y="46" fill="#f4efe9" font-size="26" font-weight="700" text-anchor="middle">Verdrahtung Fingerabdruck-Sensor ↔ ESP32-S3 Super Mini</text>
+  <text x="450" y="76" fill="#9a8f85" font-size="18" text-anchor="middle">Anschlussbelegung nach tinyTouch-Doku („3. Wire it up“), eigene Zeichnung</text>
+  <!-- Sensor -->
+  <rect x="60" y="120" width="250" height="340" rx="22" fill="#171310" stroke="#3a322b" stroke-width="2"/>
+  <text x="185" y="150" fill="#f4efe9" font-size="22" font-weight="700" text-anchor="middle">Sensor (6-polig)</text>
+  <!-- Board -->
+  <rect x="590" y="120" width="250" height="340" rx="22" fill="#171310" stroke="#3a322b" stroke-width="2"/>
+  <text x="715" y="150" fill="#f4efe9" font-size="22" font-weight="700" text-anchor="middle">ESP32-S3 Super Mini</text>
+  <g font-size="19" fill="#f4efe9">
+    <!-- Pin 1..6 Sensor (y) -->
+    <text x="90" y="200">1  VTouch</text>
+    <text x="90" y="250">2  TouchOut</text>
+    <text x="90" y="300">3  VCC</text>
+    <text x="90" y="350">4  TX</text>
+    <text x="90" y="400">5  RX</text>
+    <text x="90" y="440">6  GND</text>
+    <!-- Board pins -->
+    <text x="620" y="200">3V3</text>
+    <text x="620" y="250">GPIO2</text>
+    <text x="620" y="300">3V3</text>
+    <text x="620" y="350">RX</text>
+    <text x="620" y="400">TX</text>
+    <text x="620" y="440">GND</text>
+  </g>
+  <!-- Verbindungen -->
+  <g stroke="#FF9A3C" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M330 192 H590"/>
+    <path d="M330 242 H590"/>
+    <path d="M330 292 H590"/>
+    <path d="M330 342 H590"/>
+    <path d="M330 392 H590"/>
+    <path d="M330 432 H590"/>
+  </g>
+  <!-- Kreuzung TX/RX sichtbar machen -->
+  <text x="450" y="490" fill="#9a8f85" font-size="17" text-anchor="middle">Sensor-TX → Board-RX, Sensor-RX → Board-TX (gekreuzt). Pin 1 und 2 sind für die Touch-Erkennung, im Beispiel-Code ungenutzt.</text>
+</svg>

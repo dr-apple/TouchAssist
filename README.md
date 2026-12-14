@@ -71,6 +71,11 @@ See the [commit history](../../commits/main) for the exact diffs and reasoning.
   a firmware/hardware limitation of this specific cheap sensor clone, not something
   fixable from the ESP32 side — budget for it not working if you're on similar hardware.
 
+### Case and wiring (optional)
+
+- **Wiring diagram:** [`hardware/wiring/verdrahtung-supermini.svg`](hardware/wiring/verdrahtung-supermini.svg). Pin mapping after the tinyTouch docs (sensor pin 1 VTouch → 3V3, 2 TouchOut → GPIO2, 3 VCC → 3V3, 4 TX → RX, 5 RX → TX, 6 GND → GND).
+- **3D-printable case** for the ESP32-S3 Super Mini and the touch sensor: [`hardware/case/`](hardware/case/) with `supermini-v2-top.step` and `supermini-v2-bottom.step`. Design by [tinyTouch](https://github.com/ZimengXiong/tinyTouch), MIT license, see [`hardware/case/LICENSE-tinyTouch.txt`](hardware/case/LICENSE-tinyTouch.txt).
+
 ## Setup
 
 ### 1. Secrets
